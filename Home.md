@@ -1,0 +1,2 @@
+Welcome to the Sail1 wiki!
+The project that I am working for my capstone requires that I use a privet repository because the software that I am doing is confidential. I will not do an open source program, and I have signed a contract that didn’t allow an open source.
